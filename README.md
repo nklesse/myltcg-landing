@@ -24,4 +24,4 @@ Ninguna de las dos se escribe en este repositorio.
 
 ## Créditos
 
-Animación con GSAP, ScrollTrigger y SplitText (licencia estándar sin costo) y Lenis (MIT). Tipografía Schibsted Grotesk (SIL Open Font License, en `fuentes/`). Ilustraciones originales del proyecto.
+Animación con GSAP, ScrollTrigger y SplitText (licencia estándar sin costo) y Lenis (MIT). Tipografías Texturina y Alegreya Sans (SIL Open Font License, en `fuentes/`). Ilustraciones originales del proyecto.

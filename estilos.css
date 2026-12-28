@@ -105,6 +105,18 @@ a { color: inherit; }
 .instalar li p { margin-top: .8rem; color: var(--bruma); max-width: 40ch; }
 .instalar__nota { margin-top: clamp(3rem, 8vh, 5rem); padding: 1.4rem 1.6rem; background: var(--piedra); max-width: 68ch; }
 
+/* Privacidad y términos */
+.legal { max-width: 46rem; margin: auto; padding: clamp(6rem, 16vh, 9rem) var(--margen) 4rem; }
+.legal h1 { font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem); letter-spacing: -.015em; }
+.legal h2 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); line-height: 1.15; margin-top: 2.6rem; }
+.legal p, .legal ul { margin-top: .9rem; }
+.legal ul { padding-left: 1.2em; }
+.legal li + li { margin-top: .6rem; }
+.legal li::marker { color: var(--fuego); }
+.legal a { overflow-wrap: anywhere; text-decoration-color: var(--fuego); text-underline-offset: .2em; }
+.legal__fecha { color: var(--bruma); }
+mark { background: var(--fuego); color: #1d1005; padding: 0 .3em; }
+
 footer { padding: 2rem var(--margen) 3rem; color: var(--bruma); font-size: .9rem; }
 footer p { max-width: 75ch; }
 

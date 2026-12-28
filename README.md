@@ -25,7 +25,7 @@ El botón "Reportar bug" del juego manda el reporte a `api/reporte.js`, que comp
 
 ## Archivos
 
-`index.html`, `estilos.css` y `pagina.js` son la página. `api/descarga.js` revisa el código. `node prueba.js` comprueba esa revisión, y `node prueba-reporte.js` la de los reportes.
+`index.html`, `estilos.css` y `pagina.js` son la página. `privacidad/` y `terminos/` son los textos legales: si el juego cambia qué datos guarda, hay que actualizarlos. `api/descarga.js` revisa el código. `node prueba.js` comprueba esa revisión, y `node prueba-reporte.js` la de los reportes.
 
 ## Créditos
 

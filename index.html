@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MYL TCG: juega Primer Bloque online con tus amigos</title>
+  <meta name="description" content="Descarga MYL TCG para Windows. Tres mazos listos, partidas online con tus amigos y mazos propios.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a141c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="MYL TCG">
+  <meta property="og:description" content="Primer Bloque online, con tus amigos. Descárgalo para Windows.">
+  <meta property="og:url" content="https://myltcg-landing.vercel.app/">
+  <meta property="og:image" content="https://myltcg-landing.vercel.app/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/texturina.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <script>
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("cine");
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#descarga">Ir a la descarga</a>
+
+  <header class="barra">
+    <a class="barra__marca" href="#inicio">MYL TCG</a>
+    <a class="barra__bajar" href="#descarga">Descargar</a>
+  </header>
+
+  <main>
+    <!-- 1. La puerta y lo que hay detrás -->
+    <section class="escena puerta" id="inicio">
+      <div class="cuadro">
+        <div class="plano reinos">
+          <img class="fondo fondo--ancho" src="img/reinos.webp" srcset="img/reinos-1600.webp 1600w, img/reinos.webp 2560w" sizes="max(100vw, 178vh)" width="2560" height="1440" alt="Un castillo y un templo egipcio frente a frente, separados por un río, con un dragón volando al atardecer">
+          <div class="texto texto--reinos">
+            <h2>Dos reinos comparten el mismo río</h2>
+            <p>Faraones en una orilla, caballeros en la otra y un dragón que no le hace caso a nadie. Hay tres mazos listos para jugar, cada uno con su playmat y su dorso.</p>
+          </div>
+        </div>
+        <div class="plano umbral">
+          <img class="fondo fondo--ancho" src="img/puerta.webp" srcset="img/puerta-1600.webp 1600w, img/puerta.webp 2560w" sizes="max(100vw, 178vh)" width="2560" height="1440" fetchpriority="high" alt="Una escalera de piedra entre dos estatuas enormes: un guerrero con cabeza de chacal y un caballero con su espada">
+          <canvas class="brasas" aria-hidden="true"></canvas>
+        </div>
+        <div class="niebla" aria-hidden="true"></div>
+        <div class="texto texto--portada">
+          <h1>MYL TCG</h1>
+          <p>Primer Bloque online, contra tus amigos y desde tu computador.</p>
+          <a class="boton" href="#descarga">Descargar el juego</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Los tres mazos -->
+    <section class="escena mazos" aria-label="Los tres mazos">
+      <div class="cuadro">
+        <article class="plano mazo mazo--faraon" data-desde=".2" data-hasta=".68">
+          <img class="fondo fondo--playmat" src="img/playmat-faraon.webp" width="3160" height="880" loading="lazy" alt="Vitral de una diosa egipcia con alas verdes saliendo del agua, entre un ibis y un chacal negro">
+          <div class="texto">
+            <h2>Faraón</h2>
+            <p>Una diosa abre las alas sobre el Nilo y el chacal cuida la orilla.</p>
+          </div>
+          <img class="dorso" src="img/dorso-faraon.webp" width="630" height="900" loading="lazy" alt="Dorso azul y dorado con un escarabajo alado">
+        </article>
+        <article class="plano mazo mazo--dragon" data-desde=".3" data-hasta=".86">
+          <img class="fondo fondo--playmat" src="img/playmat-dragon.webp" width="3160" height="880" loading="lazy" alt="Un dragón verde dormido junto a un lago mientras una maga conjura una cinta de agua">
+          <div class="texto">
+            <h2>Dragón</h2>
+            <p>Duerme entre las raíces del bosque. Tú decides cuándo despertarlo.</p>
+          </div>
+          <img class="dorso" src="img/dorso-dragon.webp" width="630" height="900" loading="lazy" alt="Dorso verde y cobre con un dragón enroscado en una gema">
+        </article>
+        <article class="plano mazo mazo--caballero" data-desde=".24" data-hasta=".56">
+          <img class="fondo fondo--playmat" src="img/playmat-caballero.webp" width="3160" height="880" loading="lazy" alt="Cinco jinetes cabalgan al amanecer hacia una espada clavada en una isla, con un castillo al fondo">
+          <div class="texto">
+            <h2>Caballero</h2>
+            <p>Cinco jinetes, una sola espada y un castillo que espera entre la niebla.</p>
+          </div>
+          <img class="dorso" src="img/dorso-caballero.webp" width="630" height="900" loading="lazy" alt="Dorso burdeos y plata con una espada sobre un escudo">
+        </article>
+        <div class="naipe" aria-hidden="true">
+          <div class="naipe__giro">
+            <img src="img/dorso-faraon.webp" width="630" height="900" alt="">
+            <img src="img/dorso-dragon.webp" width="630" height="900" alt="">
+            <img src="img/dorso-caballero.webp" width="630" height="900" alt="">
+            <span class="naipe__brillo"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. La armería -->
+    <section class="armeria">
+      <img class="armeria__fondo" src="img/armeria.webp" srcset="img/armeria-1600.webp 1600w, img/armeria.webp 2560w" sizes="max(100vw, 178vh)" width="2560" height="1440" loading="lazy" alt="">
+      <div class="armeria__grilla">
+        <div class="armeria__lado">
+          <h2 data-aparece>Prepárate antes de bajar a la mesa</h2>
+          <div class="abanico" aria-hidden="true">
+            <img src="img/dorso-faraon.webp" width="630" height="900" loading="lazy" alt="">
+            <img src="img/dorso-caballero.webp" width="630" height="900" loading="lazy" alt="">
+            <img src="img/dorso-dragon.webp" width="630" height="900" loading="lazy" alt="">
+          </div>
+        </div>
+        <ul class="ventajas">
+          <li><h3>Desafía a un amigo</h3><p>Agrégalo con su nombre y número, como Nombre#1234, e invítalo a jugar desde el mismo juego.</p></li>
+          <li><h3>Practica contra el computador</h3><p>Sirve para aprender un mazo antes de usarlo contra alguien.</p></li>
+          <li><h3>Arma tu propio mazo</h3><p>Elige entre todas las cartas de la colección. El juego te avisa si algo no cumple la banlist.</p></li>
+          <li><h3>Pon la mesa a tu gusto</h3><p>Escoge tu dorso y usa la imagen que quieras como playmat. Tu rival también la ve.</p></li>
+          <li><h3>Siempre la última versión</h3><p>El juego busca actualizaciones al abrirse y las instala solo.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. La descarga -->
+    <section class="escena final">
+      <span class="final__ancla" id="descarga"></span>
+      <div class="cuadro">
+        <div class="plano">
+          <img class="fondo fondo--ancho" src="img/puerta.webp" srcset="img/puerta-1600.webp 1600w, img/puerta.webp 2560w" sizes="max(100vw, 178vh)" width="2560" height="1440" loading="lazy" alt="">
+          <canvas class="brasas" aria-hidden="true"></canvas>
+        </div>
+        <div class="texto texto--final">
+          <h2>Te esperan en la mesa</h2>
+          <a class="boton boton--grande" id="bajar" hidden>Descargar para Windows</a>
+          <p id="estado" role="status">Es una beta cerrada. Para descargar el juego, abre esta página con el enlace de invitación que te mandaron.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Instalación -->
+    <section class="instalar">
+      <h2 data-aparece>De la descarga a tu primera partida</h2>
+      <ol>
+        <li data-aparece>
+          <h3>Descárgalo</h3>
+          <p>Entra con tu enlace de invitación desde un computador con Windows y aprieta <b>Descargar</b>.</p>
+          <p>Si el navegador retiene el archivo, elige <b>Conservar</b>.</p>
+        </li>
+        <li data-aparece>
+          <h3>Instálalo</h3>
+          <p>Abre <b>MYLTCG-win-Setup</b> con doble clic. El juego se instala y se abre solo.</p>
+          <p>Si Windows muestra una advertencia, es porque el juego no tiene firma digital. Toca <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</p>
+        </li>
+        <li data-aparece>
+          <h3>Crea tu cuenta</h3>
+          <p>Ahí quedan tus mazos, tus amigos y tu historial. Anota la contraseña, porque no se puede recuperar.</p>
+          <p>Después comparte tu nombre completo, con el número, para que te agreguen.</p>
+        </li>
+      </ol>
+      <p class="instalar__nota" data-aparece>¿Tenías la versión que venía en un .zip? Deja de usarla e instala esta. Para jugar online, los dos necesitan la misma versión.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto de aficionados, sin fines comerciales. No es un producto oficial ni está afiliado a Fénix Entertainment. Mitos y Leyendas pertenece a sus dueños.</p>
+  </footer>
+
+  <script src="lib/gsap.min.js"></script>
+  <script src="lib/ScrollTrigger.min.js"></script>
+  <script src="lib/SplitText.min.js"></script>
+  <script src="lib/lenis.min.js"></script>
+  <script src="pagina.js"></script>
+</body>
+</html>

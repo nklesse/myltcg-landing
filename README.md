@@ -15,12 +15,17 @@ En Vercel, en Settings, Environment Variables:
 | --- | --- |
 | `INVITACION` | El código que va en el enlace. Si se filtra, cámbialo y vuelve a publicar (Redeploy). |
 | `GITHUB_TOKEN` | Clave de GitHub de solo lectura (Contents) para el repositorio del juego. |
+| `GITHUB_REPORTES` | Clave de GitHub que solo puede escribir Issues en el repositorio del juego. |
 
-Ninguna de las dos se escribe en este repositorio.
+Ninguna se escribe en este repositorio.
+
+## Reportes de bug
+
+El botón "Reportar bug" del juego manda el reporte a `api/reporte.js`, que comprueba que venga de una cuenta del juego y lo anota en los Issues del repositorio privado, con la etiqueta `reporte`.
 
 ## Archivos
 
-`index.html`, `estilos.css` y `pagina.js` son la página. `api/descarga.js` revisa el código. `node prueba.js` comprueba esa revisión.
+`index.html`, `estilos.css` y `pagina.js` son la página. `api/descarga.js` revisa el código. `node prueba.js` comprueba esa revisión, y `node prueba-reporte.js` la de los reportes.
 
 ## Créditos
 

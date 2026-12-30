@@ -29,7 +29,7 @@ El botón "Reportar bug" del juego manda el reporte a `api/reporte.js`, que comp
 
 ## Capturas y videos
 
-`img/juego/` y `video/` salen del juego (versión 0.16.1). No llevan cartas a la vista: ni la mano ni los Oros. `img/huevo/` e `img/premios/` son las mismas imágenes de Recompensas.
+`img/juego/` y `video/` salen del juego (versión 0.16.1). `img/cartas/` son cartas del juego y `video/bola`, `lince` y `rea` son cinemáticas de tres de ellas, sin sonido. `img/huevo/` e `img/premios/` son las mismas imágenes de Recompensas.
 
 ## Créditos
 

@@ -62,7 +62,7 @@
           <img class="fondo fondo--playmat" src="img/playmat-faraon.webp" width="3160" height="880" loading="lazy" alt="Vitral de una diosa egipcia con alas verdes saliendo del agua, entre un ibis y un chacal negro">
           <div class="texto">
             <h2>Invita a un amigo</h2>
-            <p>Cada uno juega desde su casa. Lo agregas con su nombre y número, y lo invitas desde el mismo juego.</p>
+            <p>Lo invitas desde el juego, acepta y cada uno elige su mazo sin ver el del otro. Cuando los dos marcan Listo, empieza la partida.</p>
           </div>
           <img class="dorso" src="img/dorso-faraon.webp" width="630" height="900" loading="lazy" alt="Dorso azul y dorado con un escarabajo alado">
         </article>
@@ -93,7 +93,114 @@
       </div>
     </section>
 
-    <!-- 3. La armería -->
+    <!-- 3. La mesa: capturas del juego -->
+    <section class="escena mesa" aria-labelledby="titulo-mesa">
+      <div class="cuadro">
+        <div class="mesa__texto">
+          <h2 id="titulo-mesa">Así se ve tu mesa</h2>
+          <p>Al empezar, cada playmat se desenrolla sobre la madera. Tu rival ve el tuyo y tú ves el suyo.</p>
+        </div>
+        <div class="ventana">
+          <video src="video/mesa.mp4" poster="img/juego/mesa-inicio.webp" data-quieto="img/juego/mesa-2.webp" width="1280" height="720" muted playsinline preload="none" data-video aria-label="Dos playmats se desenrollan sobre una mesa de madera: una catedral en el espacio y un mago junto a una fogata"></video>
+          <div class="ventana__capa"><img src="img/juego/mesa-1.webp" width="1920" height="1080" loading="lazy" alt="La mesa del juego con dos playmats: un barco frente a una criatura marina y una cacería de jinetes fantasma"></div>
+          <span class="rollo" aria-hidden="true"></span>
+          <div class="ventana__capa"><img src="img/juego/mesa-2.webp" width="1920" height="1080" loading="lazy" alt="La misma mesa con otros playmats y otros dorsos"></div>
+          <span class="rollo rollo--bronce" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. El final de la partida -->
+    <section class="escena victoria">
+      <div class="cuadro">
+        <video class="victoria__video" src="video/victoria.mp4" poster="img/juego/victoria.webp" data-quieto="img/juego/victoria-fin.webp" width="1280" height="732" muted playsinline preload="none" data-video aria-label="Un castillo oscuro se derrumba al amanecer frente a un estandarte negro y dorado"></video>
+        <div class="texto texto--victoria">
+          <h2>Cada partida tiene su final</h2>
+          <p>Victoria o Derrota, con su propia cinemática y su música.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Recompensas: el huevo baja al altar, se quiebra y salen tres premios -->
+    <section class="escena recompensas" aria-labelledby="titulo-recompensas">
+      <div class="cuadro">
+        <img class="altar" src="img/huevo/altar.webp" width="1920" height="1072" loading="lazy" alt="Un altar de piedra tallada con un nido en el centro">
+        <img class="altar altar--vivo" src="img/huevo/altar-vivo.webp" width="1920" height="1072" loading="lazy" alt="">
+        <div class="haces" aria-hidden="true"></div>
+        <div class="huevo" aria-hidden="true">
+          <img src="img/huevo/huevo.webp" width="520" height="748" loading="lazy" alt="">
+          <img class="huevo__vivo" src="img/huevo/huevo-vivo.webp" width="520" height="748" loading="lazy" alt="">
+        </div>
+        <canvas class="trozos" aria-hidden="true"></canvas>
+        <div class="destello" aria-hidden="true"></div>
+        <div class="texto texto--huevo">
+          <h2 id="titulo-recompensas">Gana recompensas jugando</h2>
+          <p>El primer huevo llega al terminar una partida, ganes o pierdas. Los demás, al probar cada raza contra mazos distintos.</p>
+        </div>
+        <div class="cartas">
+            <figure class="carta carta--R">
+              <div class="carta__giro">
+                <div class="carta__frente">
+                  <img class="carta__cristal" src="img/huevo/cristal-R.webp" width="200" height="200" loading="lazy" alt="">
+                  <img class="carta__premio" src="img/premios/gato-oro.webp" width="628" height="900" loading="lazy" alt="Un gato negro sentado entre flores, con la luna dorada detrás">
+                  <figcaption><b>Gato de Oro</b><span>Rara</span></figcaption>
+                </div>
+                <img class="carta__reverso" src="img/huevo/reverso.webp" width="560" height="784" loading="lazy" alt="">
+              </div>
+            </figure>
+            <figure class="carta carta--M">
+              <div class="carta__giro">
+                <div class="carta__frente">
+                  <img class="carta__cristal" src="img/huevo/cristal-M.webp" width="200" height="200" loading="lazy" alt="">
+                  <img class="carta__premio" src="img/premios/gato-trueno.webp" width="628" height="900" loading="lazy" alt="Un gato de pie entre nubes con un rayo en cada garra">
+                  <figcaption><b>Gato del Trueno</b><span>Mítica</span></figcaption>
+                </div>
+                <img class="carta__reverso" src="img/huevo/reverso.webp" width="560" height="784" loading="lazy" alt="">
+              </div>
+            </figure>
+            <figure class="carta carta--E">
+              <div class="carta__giro">
+                <div class="carta__frente">
+                  <img class="carta__cristal" src="img/huevo/cristal-E.webp" width="200" height="200" loading="lazy" alt="">
+                  <img class="carta__premio carta__premio--ancho" src="img/premios/caceria-espectral.webp" width="1600" height="446" loading="lazy" alt="Jinetes fantasma de fuego verde cabalgando de noche">
+                  <figcaption><b>Cacería Espectral</b><span>Épica</span></figcaption>
+                </div>
+                <img class="carta__reverso" src="img/huevo/reverso.webp" width="560" height="784" loading="lazy" alt="">
+              </div>
+            </figure>
+        </div>
+        <div class="premio">
+          <div class="premio__dorso vivo"><img src="img/premios/gato-trueno.webp" width="628" height="900" loading="lazy" alt=""><img class="vivo__otro" src="img/premios/gato-trueno-2.webp" width="628" height="900" loading="lazy" alt=""></div>
+          <div class="premio__texto">
+            <img src="img/huevo/cristal-M.webp" width="200" height="200" loading="lazy" alt="">
+            <h3>Gato del Trueno</h3>
+            <p class="premio__tipo">Mítica, dorso con movimiento</p>
+            <p>Cada huevo trae tres premios y te quedas con uno.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="coleccion">
+      <div class="coleccion__texto">
+        <h2 data-aparece>Arma tu colección</h2>
+        <p data-aparece>Hay 24 recompensas: dorsos, playmats, brillos, marcos y colores de rollo. Se usan en la mesa y tu rival también las ve.</p>
+      </div>
+      <div class="riel" tabindex="0" role="group" aria-label="Algunas recompensas">
+        <ul>
+          <li><div class="pieza vivo vivo--lento"><img src="img/premios/ciervo-luna.webp" width="628" height="900" loading="lazy" alt=""><img class="vivo__otro" src="img/premios/ciervo-luna-2.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-M.webp" width="200" height="200" loading="lazy" alt="">Ciervo de la Luna</li>
+          <li><div class="pieza"><img src="img/premios/dragon-torre.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-E.webp" width="200" height="200" loading="lazy" alt="">Dragón de la Torre</li>
+          <li><div class="pieza"><img src="img/premios/rey-cenizas.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-E.webp" width="200" height="200" loading="lazy" alt="">Rey de Cenizas</li>
+          <li><div class="pieza"><img src="img/premios/descanso.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-R.webp" width="200" height="200" loading="lazy" alt="">Descanso</li>
+          <li><div class="pieza"><img src="img/premios/rey-sin-rostro.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-R.webp" width="200" height="200" loading="lazy" alt="">Rey sin Rostro</li>
+          <li><div class="pieza"><img src="img/premios/gato-y-luna.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-R.webp" width="200" height="200" loading="lazy" alt="">Gato y Luna</li>
+          <li><div class="pieza"><img src="img/premios/gato-oro.webp" width="628" height="900" loading="lazy" alt=""></div><img class="cristal" src="img/huevo/cristal-R.webp" width="200" height="200" loading="lazy" alt="">Gato de Oro</li>
+        </ul>
+      </div>
+      <img class="coleccion__captura" data-aparece src="img/juego/coleccion.webp" width="1920" height="1080" loading="lazy" alt="Pantalla Recompensas del juego, con la colección de dorsos, playmats, brillos, marcos y colores de rollo">
+    </section>
+
+    <!-- 6. La armería -->
     <section class="armeria">
       <img class="armeria__fondo" src="img/armeria.webp" srcset="img/armeria-1600.webp 1600w, img/armeria.webp 2560w" sizes="max(100vw, 178vh)" width="2560" height="1440" loading="lazy" alt="">
       <div class="armeria__grilla">
@@ -107,17 +214,17 @@
         </div>
         <ul class="ventajas">
           <li><h3>Mazos propios</h3><p>Guarda todos los que quieras en tu cuenta y cambia de uno a otro antes de cada partida.</p></li>
-          <li><h3>Partidas online</h3><p>Juega con tus amigos, cada uno en su computador.</p></li>
-          <li><h3>Partidas contra el computador</h3><p>Para una prueba rápida cuando no hay nadie conectado.</p></li>
+          <li><h3>Partidas online</h3><p>Juega con tus amigos, cada uno en su computador. Los invitas desde tu lista o con un código.</p></li>
+          <li><h3>Partidas contra el computador</h3><p>Eliges con qué mazo juega él, incluso uno tuyo, para practicar justo lo que te cuesta.</p></li>
           <li><h3>Reglas de Primer Bloque</h3><p>El juego aplica las reglas y revisa los límites de la banlist.</p></li>
-          <li><h3>Mazos listos</h3><p>Hay algunos armados para que puedas jugar desde el primer día.</p></li>
+          <li><h3>21 mazos listos</h3><p>De once razas, para jugar desde el primer día o probar el tuyo contra ellos.</p></li>
           <li><h3>Historial</h3><p>Revisa contra qué mazos jugaste y cómo te fue.</p></li>
-          <li><h3>Tu playmat y tu dorso</h3><p>Elige entre los que trae el juego o usa una imagen tuya como playmat. Tu rival también la ve.</p></li>
+          <li><h3>Tu propio playmat</h3><p>Usa una imagen tuya, o elige entre los que trae el juego y los que ganas.</p></li>
         </ul>
       </div>
     </section>
 
-    <!-- 4. La descarga -->
+    <!-- 7. La descarga -->
     <section class="escena final">
       <span class="final__ancla" id="descarga"></span>
       <div class="cuadro">
@@ -133,7 +240,7 @@
       </div>
     </section>
 
-    <!-- 5. Instalación -->
+    <!-- 8. Instalación -->
     <section class="instalar">
       <h2 data-aparece>Cómo instalarlo</h2>
       <ol>
@@ -149,7 +256,7 @@
         </li>
         <li data-aparece>
           <h3>Crea tu cuenta</h3>
-          <p>Ahí quedan tus mazos, tus amigos y tu historial. Anota la contraseña, porque no se puede recuperar.</p>
+          <p>Ahí quedan tus mazos, tus amigos y tu historial. Anota la contraseña, o vincula una cuenta de Unity para poder recuperarla.</p>
           <p>Después comparte tu nombre completo, con el número, para que te agreguen.</p>
         </li>
       </ol>

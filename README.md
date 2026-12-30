@@ -27,6 +27,10 @@ El botón "Reportar bug" del juego manda el reporte a `api/reporte.js`, que comp
 
 `index.html`, `estilos.css` y `pagina.js` son la página. `privacidad/` y `terminos/` son los textos legales: si el juego cambia qué datos guarda, hay que actualizarlos. `api/descarga.js` revisa el código. `node prueba.js` comprueba esa revisión, y `node prueba-reporte.js` la de los reportes.
 
+## Capturas y videos
+
+`img/juego/` y `video/` salen del juego (versión 0.16.1). No llevan cartas a la vista: ni la mano ni los Oros. `img/huevo/` e `img/premios/` son las mismas imágenes de Recompensas.
+
 ## Créditos
 
 Animación con GSAP, ScrollTrigger y SplitText (licencia estándar sin costo) y Lenis (MIT). Tipografías Texturina y Alegreya Sans (SIL Open Font License, en `fuentes/`). Ilustraciones originales del proyecto.
